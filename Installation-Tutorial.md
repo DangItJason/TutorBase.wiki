@@ -4,11 +4,11 @@ Local Environment Setup:
 
 **1) Install Node.js: **
 
-    https://nodejs.org/en/download/
+https://nodejs.org/en/download/
 
 2) Create a folder and clone the directory from Github using the line below
 
-    Git clone https://github.com/DangItJason/TutorBase.git
+Git clone https://github.com/DangItJason/TutorBase.git
 
 **3) Install dependencies:**
 
