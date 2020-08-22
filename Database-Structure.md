@@ -51,5 +51,29 @@ Tutor DataBase
 
 }
 
+Class DataBase
+
+Subject_ID : {
+
+	{
+
+	Course_ID_1 : [tutor_email, … , ],
+
+	Course_Name : String
+
+	},
+
+{
+
+	Course_ID_2 : [tutor_email, … , ],
+
+	Course_Name : String
+
+	},
+
+...
+
+}
+
 
 
