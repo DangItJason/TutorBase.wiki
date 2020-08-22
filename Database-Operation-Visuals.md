@@ -24,5 +24,14 @@
 
 * Send GET req. To server to send (email/text) notification to client and tutor
 
+2. Load tutor and client dashboard w/ appointment information
+
+* Send GET req. to get appointment data on tutor (if on tutor dashboard)
+
+* Send GET req. To get appointment data on client (if on client dashboard meetings tab)
+
+* Use grabbed data to load into components before rendering.
+
+
 
 
