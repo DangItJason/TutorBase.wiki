@@ -1,10 +1,10 @@
-X : Y -> X maps to Y (key/value pair)
+**X : Y -> X maps to Y (key/value pair)**
 
-[ ] -> array
+**[ ] -> array**
 
 
 
-Client DataBase
+### **Client DataBase**
 
 DataStructure:
 
@@ -21,7 +21,7 @@ DataStructure:
 
 }
 
-Tutor DataBase
+### **Tutor DataBase**
 
 {
 
@@ -51,7 +51,7 @@ Tutor DataBase
 
 }
 
-Class DataBase
+### **Class DataBase**
 
 Subject_ID : {
 
