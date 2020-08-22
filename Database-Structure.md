@@ -21,3 +21,35 @@ DataStructure:
 
 }
 
+Tutor DataBase
+
+{
+
+	Email : xxx,
+
+	Password : xxx,
+
+	Appointments : [x : [time, location, client_name, price, notes], … ],
+
+	Past_Appointments: []
+
+	Availability : xxx - yyy,
+
+	Price : xxx,
+
+	Tutor_info : {
+
+		Academic_year : xxx,
+
+		Experience : xxx,
+
+		Language(s) : xxx,
+		
+}, 
+
+	Courses : [Course_ID1, Course_ID2, ...],
+
+}
+
+
+
