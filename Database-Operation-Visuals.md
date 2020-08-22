@@ -9,3 +9,20 @@
 .get(‘/subjects/:subject_id’) → returns all course names within subject_id
 
 .get(‘/subjects/:subject_id/:course_id’) → returns all tutor_ids within course_id
+
+### Features
+
+1. Provide tutor and client w/ appointment information
+
+* Client hits book.
+
+* Send POST req. w/ stored local tutor data to server. Update DB.
+
+* Send POST req. w/ stored local client data to server. Update DB.
+
+* Send back success/error code(s).
+
+* Send GET req. To server to send (email/text) notification to client and tutor
+
+
+
