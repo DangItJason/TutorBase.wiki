@@ -32,6 +32,20 @@
 
 * Use grabbed data to load into components before rendering.
 
+3. UI Flow
+
+Two ways to approach this.. 
+
+* (1) Single get req. -> return all OBJ. 
+
+> > Approach (1) is simpler at a smaller scale
+
+* (2) Iterative get req at each UI step -> return within single depth.
+
+> > Approach (2) is more scalable
+
+
+
 
 
 
