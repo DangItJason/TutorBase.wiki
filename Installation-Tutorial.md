@@ -9,26 +9,25 @@ Local Environment Setup:
 
 **2) Create a folder and clone the directory from GitHub using the line below**
 
-    `$ git clone https://github.com/DangItJason/TutorBase.git`
+    $ git clone https://github.com/DangItJason/TutorBase.git
 
 **3) Install dependencies:**
 
     Dependencies must be installed for both the client and server folders.
 
-    `$ cd client` to navigate to client
-    `$ npm install` to install client-side dependencies
-
-    `$ cd server` to navigate to server
-    `$ npm install` to install server-side dependencies
+    $ cd client
+    $ npm install
+    $ cd ../server
+    $ npm install
 
 **4) Starting the application**
 
     Run each set of commands in separate terminals.
 
     To start the client (front-end):
-    `$ cd client`
-    `$ npm start`
+    $ cd client
+    $ npm start
 
     To start the server (back-end):
-    `$ cd server`
-    `$ npm start`
+    $ cd server
+    $ npm start
