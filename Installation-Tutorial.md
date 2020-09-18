@@ -7,21 +7,28 @@ Local Environment Setup:
     https://nodejs.org/en/download/
 
 
-**2) Create a folder and clone the directory from Github using the line below**
+**2) Create a folder and clone the directory from GitHub using the line below**
 
-    Git clone https://github.com/DangItJason/TutorBase.git
+    `$ git clone https://github.com/DangItJason/TutorBase.git`
 
 **3) Install dependencies:**
 
-    Navigate to both the server and client folders on the command line and use npm install on each one:
+    Dependencies must be installed for both the client and server folders.
 
-    npm install (use the line in both folders)
+    `$ cd client` to navigate to client
+    `$ npm install` to install client-side dependencies
 
-**4) Starting the server**
+    `$ cd server` to navigate to server
+    `$ npm install` to install server-side dependencies
 
-    Choose which end (front end = client, back end = server) and navigate to the folder.
+**4) Starting the application**
 
-    Using "npm start" from that folder will start the server and typing localhost:3000 into any browser will open the it.
+    Run each set of commands in separate terminals.
 
- 
+    To start the client (front-end):
+    `$ cd client`
+    `$ npm start`
 
+    To start the server (back-end):
+    `$ cd server`
+    `$ npm start`
