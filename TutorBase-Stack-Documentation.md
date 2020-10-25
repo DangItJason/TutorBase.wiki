@@ -1,0 +1,17 @@
+Below are linked resources and documentation to the foundation that TutorBase serves on.
+
+***
+**Front-End**
+
+* [React.js](https://reactjs.org/docs/getting-started.html)
+* [React Strap](https://reactstrap.github.io/)
+* [React Router](https://reactrouter.com/)
+* [Redux](https://redux.js.org/tutorials/essentials/part-1-overview-concepts)
+
+**Back-End**
+* [Node.js](https://nodejs.org/en/docs/)
+* [Express.js](https://expressjs.com/)
+* [Express Sessions](https://www.tutorialspoint.com/expressjs/expressjs_sessions.htm)
+* [MongoDB](https://docs.mongodb.com/)
+* [Mongoose](https://mongoosejs.com/)
+* [Mongo Atlas](https://www.mongodb.com/cloud/atlas)
