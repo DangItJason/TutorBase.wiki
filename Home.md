@@ -2,6 +2,9 @@
 
 
 ### Welcome to the TutorBase wiki
+TutorBase is a tutor-student connection website for Rensselaer Polytechnic Institute. Students are able to find tutors for classes 
+they need help in and also register to be tutors to help others.  
+This project is currently under development. 
 
 ### Installing and Running
 - '$ cd client' to navigate to the client
