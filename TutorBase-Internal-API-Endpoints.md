@@ -1,7 +1,7 @@
 Below is documentation for all of TutorBase's API endpoints for internal use, from `master`.
 
 ***
-### **/api/catalog**
+### **/catalog**
 * **GET** `/` → Get all Subject objects\
     _Params_: `None`
 
@@ -25,11 +25,6 @@ Below is documentation for all of TutorBase's API endpoints for internal use, fr
     _Request Body_:\
     `course_id: ObjectID`\
     `name: String`
-
-* **POST** `/course/update` → Update a Course object with a new User (tutor)\
-    _Request Body_:\
-    `course_id: ObjectID`\
-    `tutor_id: ObjectID`
 
 * **POST** `/tutors` → Get all Users (tutors) from a list of User (tutor) ObjectIDs\
     _Request Body_:\
