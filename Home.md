@@ -7,14 +7,26 @@ they need help in and also register to be tutors to help others.
 This project is currently under development. 
 
 ### Installing and Running
-- '$ cd client' to navigate to the client
-- '$ npm install' to install client-side dependencies
+Checkout the [Installation Guide Page](https://github.com/DangItJason/TutorBase/wiki/Installation-Tutorial)
 
-- '$ cd server' to navigate to the server
-- '$ npm install' to install server-side dependencies
+***
 
-- '$ npm start' 
+## New Developers:
 
+### New to Git?
+Checkout the [Basic Git Tutorial](https://github.com/DangItJason/TutorBase/wiki/Basic-Git-Tutorial)
+
+### New to the MERN Stack?
+Checkout the [Stack Documentation](https://github.com/DangItJason/TutorBase/wiki/TutorBase-Stack-Documentation)<br/>
+Checkout the [Project Organization](https://github.com/DangItJason/TutorBase/wiki/Project-Organization-Introduction)<br/>
+Also checkout the resources channel in the Discord server
+
+### Unsure of the Structure?
+Checkout the [Front End Structure](https://github.com/DangItJason/TutorBase/wiki/Front-End-Structure)<br/>
+Checkout the [Database Structure](https://github.com/DangItJason/TutorBase/wiki/Database-Structure)
+
+### Unsure of the Endpoints?
+Checkout the [API Endpoints](https://github.com/DangItJason/TutorBase/wiki/TutorBase-Internal-API-Endpoints)
 
 ***
 
