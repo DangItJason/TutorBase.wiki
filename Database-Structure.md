@@ -2,54 +2,42 @@
 
 **[ ] -> array**
 
+### **User Database**
 
+	Email: xxx
 
-### **Client DataBase**
+	Password: xxx
 
-DataStructure:
+	First Name: xxx
 
+	Last Name: xxx
 
-{	
+	Description: xxx
 
-	Email : xxx
+	Client (Object):
 
-	Password : xxx
+		pending (array of appointments): xxx
 
-	Appointments : [appointment_id : [course_id, time, location, tutor_name, price, notes], …, ],
+		upcoming (array of appointments): xxx	
 
-	Past_Appointments: []
+		completed (array of appointments): xxx
 
-}
+		denied (array of appointments): xxx
 
-### **Tutor DataBase**
+	Tutor (Object):
 
-{
+		interval: xxx
 
-	Email : xxx,
+		profile_img: xxx
 
-	Password : xxx,
+		price: xxx
 
-	Appointments : [x : [time, location, client_name, price, notes], … ],
+		description: xxx
 
-	Past_Appointments: []
+		times (availability times arrays): xxx
 
-	Availability : xxx - yyy,
+		courses (array of courses they tutor in): xxx
 
-	Price : xxx,
-
-	Tutor_info : {
-
-		Academic_year : xxx,
-
-		Experience : xxx,
-
-		Language(s) : xxx,
-		
-}, 
-
-	Courses : [Course_ID1, Course_ID2, ...],
-
-}
 
 ### **Class DataBase**
 
