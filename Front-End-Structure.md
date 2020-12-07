@@ -30,7 +30,9 @@ To navigate to this folder go to 'cd /TutorBase/client/src/components '
 ## tutorCard ## 
 ##### #####
 
-## meetings ##
+## Meetings ##
+-meetings.js
+-MeetingCard.js
 ##### Client Meetings Dashboard #####
 This is a portion/tab of the dashboard present for both clients and tutors. It displays a scrolling page of card components full of meeting information representing a meeting between a tutor and a client. The meeting class has a redux state implemented that holds and gathers appointment details from our backend to be represented as these card components. The state is made up of an array of appointment objects that are mapped to the meeting cards.
 
