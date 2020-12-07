@@ -1,0 +1,1 @@
+The client meetings page shows our users (clients or users) previous, upcoming, or rejected meetings
