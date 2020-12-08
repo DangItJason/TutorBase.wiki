@@ -5,8 +5,8 @@ not familiar with the technology.
 **Front-End**
 
 * [React.js](https://reactjs.org/docs/getting-started.html)
-* [React Strap](https://reactstrap.github.io/) 
-*[Bootstrap](https://getbootstrap.com/)
+* [React Strap](https://reactstrap.github.io/)
+* [Bootstrap](https://getbootstrap.com/)
 * [React Router](https://reactrouter.com/)
 * [Redux](https://redux.js.org/tutorials/essentials/part-1-overview-concepts)
 
