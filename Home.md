@@ -5,33 +5,39 @@
 TutorBase is a tutor-student connection website for Rensselaer Polytechnic Institute. Students are able to find tutors for classes 
 they need help in and also register to be tutors to help others.  
 
-The purpose of this wiki is to help new developers onboard to the project easily. Follow the links below to important documents and references to get started on the project.
+The purpose of this wiki is to help new developers onboard to the project easily. Follow the links below for important documents and references to help you get started on the project.
 
-This project is currently under development. 
+This project is currently under development. Our goal is for a Fall 2021 release date.
 
-### Installing and Running
-Checkout the [Installation Guide Page](https://github.com/DangItJason/TutorBase/wiki/Installation-Tutorial)
 
 ***
 
-## New Developers:
+## New Developer Guide:
 
-### New to Git?
-Checkout the [Basic Git Tutorial](https://github.com/DangItJason/TutorBase/wiki/Basic-Git-Tutorial)
+### Installation
+Checkout the [Installation Guide Page](https://github.com/DangItJason/TutorBase/wiki/Installation-Tutorial) on how to get this codebase downloaded to your device.
 
-### New to the MERN Stack?
-Checkout the [Stack Documentation](https://github.com/DangItJason/TutorBase/wiki/TutorBase-Stack-Documentation)<br/>
-Checkout the [Project Organization](https://github.com/DangItJason/TutorBase/wiki/Project-Organization-Introduction)<br/>
-Also checkout the resources channel in the Discord server
+### Version Control
+If you are new to Version Control Systems like **Git**,
+then check out our quick tutorial on Git and how we use it in this project [here](https://github.com/DangItJason/TutorBase/wiki/Basic-Git-Tutorial).
 
-### Unsure of the Structure?
-Checkout the [Front End Structure](https://github.com/DangItJason/TutorBase/wiki/Front-End-Structure)<br/>
-Checkout the [Database Structure](https://github.com/DangItJason/TutorBase/wiki/Database-Structure)
+### Technology and Tools
+Our project uses MERN Stack or MongoDB, Express.js, React.js and Node.js as the backbone of our system. If you are new or unfamilar with any of these
+technologies, then checkout the [Stack Documentation](https://github.com/DangItJason/TutorBase/wiki/TutorBase-Stack-Documentation) to learn about MERN stack and the other third-party dependencies we rely on.<br/>
 
-### Unsure of the Endpoints?
-Checkout the [API Endpoints](https://github.com/DangItJason/TutorBase/wiki/TutorBase-Internal-API-Endpoints)
+It is recommended you also checkout [Project Organization](https://github.com/DangItJason/TutorBase/wiki/Project-Organization-Introduction) to understand how this project is organized.<br/>
+
+If you need additional help, checkout the resources channel in the Discord server or ask one of your Project Mangers.
+
+### View Structure
+To learn more in detail about our main view components and how they work, checkout the [Front End Structure].(https://github.com/DangItJason/TutorBase/wiki/Front-End-Structure)<br/>
+
+### Database Structure
+To learn more in detail about our database design, check out the [Database Structure](https://github.com/DangItJason/TutorBase/wiki/Database-Structure)
+
+### Endpoints
+To learn more about our basic communication channels, checkout the [API Endpoints](https://github.com/DangItJason/TutorBase/wiki/TutorBase-Internal-API-Endpoints).
 
 ***
 
-
-Refer to the sidebar to navigate.
+Refer to the sidebar to navigate the named and additional resources.
