@@ -1,4 +1,5 @@
-Below are linked resources and documentation to the foundation that TutorBase serves on.
+Below are linked resources and documentation to the foundation that TutorBase serves on. You should check these links out first if you are
+not familiar with the technology.
 
 ***
 **Front-End**
