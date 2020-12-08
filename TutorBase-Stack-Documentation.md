@@ -15,3 +15,4 @@ Below are linked resources and documentation to the foundation that TutorBase se
 * [MongoDB](https://docs.mongodb.com/)
 * [Mongoose](https://mongoosejs.com/)
 * [Mongo Atlas](https://www.mongodb.com/cloud/atlas)
+* [MongoDB Compass](https://www.mongodb.com/products/compass)
