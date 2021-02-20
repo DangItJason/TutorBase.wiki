@@ -9,6 +9,7 @@ not familiar with the technology.
 * [Bootstrap](https://getbootstrap.com/)
 * [React Router](https://reactrouter.com/)
 * [Redux](https://redux.js.org/tutorials/essentials/part-1-overview-concepts)
+* [Redux Starter Kit](https://redux-starter-kit.js.org/introduction/getting-started)
 
 **Back-End**
 * [Node.js](https://nodejs.org/en/docs/)
