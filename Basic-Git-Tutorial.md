@@ -42,7 +42,7 @@ Firstly make sure you have created an account on Github.
 
     git push origin name_of_branch (pushes changes to the branch named, again should not be the master branch)
 
-** External Resources **
+**External Resources:**
 Git is easy to pickup but can be hard to master. Take a look at these resources for more info:
  - https://rogerdudler.github.io/git-guide/
 
