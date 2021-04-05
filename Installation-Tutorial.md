@@ -9,7 +9,11 @@ Local Environment Setup:
 
 **2) Create a folder and clone the directory from GitHub using the line below**
 
-    $ git clone https://github.com/DangItJason/TutorBase.git
+    ```$ git clone https://github.com/DangItJason/TutorBase.git```
+
+    **Note: **
+    If you are using WSL2 and experience issues running the frontend/updating the frontend in real time, you may need to clone the TutorBase repository to WSL directly. In other words, navigate to a directory such as `/home` by typing `cd` followed by the clone command above.
+
 
 **3) Install dependencies:**
 
@@ -31,3 +35,5 @@ Local Environment Setup:
     To start the server (back-end):
     $ cd server
     $ npm start
+
+
