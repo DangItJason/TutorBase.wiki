@@ -11,7 +11,7 @@ Local Environment Setup:
 
     $ git clone https://github.com/DangItJason/TutorBase.git
 
-**Note: **
+**Note:**
 If you are using WSL2 and experience issues running the frontend/updating the frontend in real time, you may need to clone the TutorBase repository to WSL directly. In other words, navigate to a directory such as `/home` by typing `cd` followed by the clone command above.
 
 
