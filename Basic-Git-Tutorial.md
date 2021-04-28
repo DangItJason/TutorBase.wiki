@@ -45,8 +45,7 @@ Firstly make sure you have created an account on Github.
 **External Resources:**
 Git is easy to pickup but can be hard to master. Take a look at these resources for more info:
  - https://rogerdudler.github.io/git-guide/
-
-
+ - I would also recommend checking out https://learngitbranching.js.org/ for an integrative tutorial, shoutout to OSS for showing this!
 
 
 
