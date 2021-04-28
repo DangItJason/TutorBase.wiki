@@ -1,14 +1,5 @@
-### API Operations
-
-.get(‘/clients’) → returns all client objects
-
-.get(‘/tutors’) → returns all tutor objects
-
-.get(‘/subjects’) → returns all subject_ids
-
-.get(‘/subjects/:subject_id’) → returns all course names within subject_id
-
-.get(‘/subjects/:subject_id/:course_id’) → returns all tutor_ids within course_id
+### API Operations (NOTE THAT API OPERATIONS HAVE CHANGE SIGNIFICATLY SPRING 2021)
+Please see https://github.com/DangItJason/TutorBase/wiki/TutorBase-Internal-API-Endpoints for an updated list!
 
 ### Features
 
