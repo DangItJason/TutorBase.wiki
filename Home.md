@@ -7,7 +7,7 @@ they need help in and also register to be tutors to help others.
 
 The purpose of this wiki is to help new developers onboard to the project easily. Follow the links below for important documents and references to help you get started on the project.
 
-This project is currently under development. Our goal is for a Fall 2021 release date.
+This project is currently under development. Our goal is for a Fall 2022 release date. We only have a few bugs to work out and we should be good for a full release! At the moment we are unsure of what deployment opportunies we can use but are looking into it. If you have any suggestions please join our discord: https://discord.gg/QvFcd9f6aU
 
 
 ***
