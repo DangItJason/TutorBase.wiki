@@ -17,13 +17,22 @@ This project is currently under development. Our goal is for a Fall 2021 release
 ### Installation
 Checkout the [Installation Guide Page](https://github.com/DangItJason/TutorBase/wiki/Installation-Tutorial) on how to get this codebase downloaded to your device.
 
+- Then run npm install under both client and server to get the required packages
+
 ### Version Control
 If you are new to Version Control Systems like **Git**,
 then check out our quick tutorial on Git and how we use it in this project [here](https://github.com/DangItJason/TutorBase/wiki/Basic-Git-Tutorial).
 
+- Its not required, but this project may use conventional commits in the future to automatically generate changelogs. 
+ - Checkout https://www.conventionalcommits.org/
+
 ### Technology and Tools
 Our project uses MERN Stack or MongoDB, Express.js, React.js and Node.js as the backbone of our system. If you are new or unfamilar with any of these
 technologies, then checkout the [Stack Documentation](https://github.com/DangItJason/TutorBase/wiki/TutorBase-Stack-Documentation) to learn about MERN stack and the other third-party dependencies we rely on.<br/>
+
+- We also use Reactstrap as our UI library and ToastUI for some components such as the calendar:
+ - https://ui.toast.com/tui-calendar
+ - https://reactstrap.github.io/
 
 It is recommended you also checkout [Project Organization](https://github.com/DangItJason/TutorBase/wiki/Project-Organization-Introduction) to understand how this project is organized.<br/>
 
