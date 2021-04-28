@@ -34,6 +34,8 @@ technologies, then checkout the [Stack Documentation](https://github.com/DangItJ
  - https://ui.toast.com/tui-calendar
  - https://reactstrap.github.io/
 
+As of spring 2021 we have refactored the project, the frontend now use Typescript and react 17. If you are not familiar with typescript it is just typed javascript, checkout: https://www.typescriptlang.org/
+
 It is recommended you also checkout [Project Organization](https://github.com/DangItJason/TutorBase/wiki/Project-Organization-Introduction) to understand how this project is organized.<br/>
 
 If you need additional help, checkout the resources channel in the Discord server or ask one of your Project Mangers.
