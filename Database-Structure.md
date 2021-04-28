@@ -1,67 +1,73 @@
-**X : Y -> X maps to Y (key/value pair)**
-
+**X : Y -> X maps to Y (key/value pair)** (NOTE THAT DATABASE STRUCUTURES CHANGED SIGNIFICANTLY SPRING 2021)
+ 
 **[ ] -> array**
 
-### **User Database**
+### **User Schema**
 
-	Email: xxx
+    {
+       email: {type: String, required: true}, // User email (ID)
+       first_name: {type: String, required: true},
+       last_name: {type: String, required: true},
+       profile_img: {type: String, default: ""},
+       phone: {type: String, default: ""},
+    }
 
-	Password: xxx
+### **Tutor Schema**
 
-	First Name: xxx
+    {
+    userId: {type: String, required: true}, // This is the "user"'s id. The mongoDB ID that was created when creating a user
+    email: {type: String, required: true}, // User email (ID)
+    first_name: {type: String, required: true},
+    last_name: {type: String, required: true},
 
-	Last Name: xxx
+    profile_img: {type: String, default: ""},
+    phone: {type: String, default: ""},
 
-	Description: xxx
+    // Time they can tutor
+    times: {"Sunday": [[Number, Number]], "Monday": [[Number, Number]], "Tuesday": [[Number, Number]], "Wednesday": [[Number, Number]], "Thursday": [[Number, Number]], "Friday": [[Number, Number]], "Saturday": [[Number, Number]]},
 
-	Client (Object):
+    price: {type: Number, default: 30},
+    interval: {type: Number, default: 30},
+    }
 
-		pending (array of appointments): xxx
+### **Tokens Schema**
 
-		upcoming (array of appointments): xxx	
+    {
+    token: { type: String, required: true },
+    uid: { type: mongoose.Schema.Types.ObjectId, ref: 'User' }
+    }
 
-		completed (array of appointments): xxx
+### **Subject Schema**
 
-		denied (array of appointments): xxx
+    {
+    id: {type: String, required: true}, // Subject ID
+    {
 
-	Tutor (Object):
+### **Course Schema**
 
-		interval: xxx
+    {
+    id: {type: String, required: true}, // Course ID
+    subject: {type: String, required: true},
+    name: {type: String, required: true}, // Course Name
+    tutors: [Schema.ObjectId] // Array of Tutor IDs (Object IDs)
+    }
 
-		profile_img: xxx
+### **Appointment Schema**
 
-		price: xxx
+    {
+    appt_id: {type: String, required: true},
+    course_id: {type: String, required: true},
 
-		description: xxx
+    start_time: {type: Date, required: true},
+    end_time: {type: Number, required: true},
 
-		times (availability times arrays): xxx
+    location: {type: String, required: true},
 
-		courses (array of courses they tutor in): xxx
+    tutor_id: {type: Schema.ObjectId, required: true}, // Object ID of tutor
+    client_id: {type: Schema.ObjectId, required: true}, // Object ID of client
 
+    price: {type: Number, required: true}, // Total price of session
+    notes: String,
 
-### **Class DataBase**
-
-Subject_ID : {
-
-	{
-
-	Course_ID_1 : [tutor_email, … , ],
-
-	Course_Name : String
-
-	},
-
-{
-
-	Course_ID_2 : [tutor_email, … , ],
-
-	Course_Name : String
-
-	},
-
-...
-
-}
-
-
-
+    confirmed: {type: Boolean, default: false} // Accepted by tutor
+    }
