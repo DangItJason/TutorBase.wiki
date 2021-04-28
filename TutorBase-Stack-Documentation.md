@@ -5,7 +5,7 @@ not familiar with the technology.
 **Front-End**
 
 * [React.js](https://reactjs.org/docs/getting-started.html)
-* Typescript
+* [Typescript](https://www.typescriptlang.org/)
 * [React Strap](https://reactstrap.github.io/)
 * [Bootstrap](https://getbootstrap.com/)
 * [React Router](https://reactrouter.com/)
