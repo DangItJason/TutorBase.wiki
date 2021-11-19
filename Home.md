@@ -25,6 +25,8 @@ then check out our quick tutorial on Git and how we use it in this project [here
 
 - Its not required, but this project may use conventional commits in the future to automatically generate changelogs. 
  - Checkout https://www.conventionalcommits.org/
+- We also try to use GitFlow which is a branch organization system (master, develop, feature, hotfix)
+ - Read more here: https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
 
 ### Technology and Tools
 Our project uses MERN Stack or MongoDB, Express.js, React.js and Node.js as the backbone of our system. If you are new or unfamilar with any of these
@@ -33,8 +35,9 @@ technologies, then checkout the [Stack Documentation](https://github.com/DangItJ
 - We also use Reactstrap as our UI library and ToastUI for some components such as the calendar:
  - https://ui.toast.com/tui-calendar
  - https://reactstrap.github.io/
+- We also use various other npm packages and as you work on the project you will see them
 
-As of spring 2021 we have refactored the project, the frontend now use Typescript and react 17. If you are not familiar with typescript it is just typed javascript, checkout: https://www.typescriptlang.org/
+As of spring 2021 we have refactored the project, the frontend now use Typescript and react 17. If you are not familiar with typescript it is just typed javascript, checkout: https://www.typescriptlang.org/. Note that react 17 uses "hooks" and "functional components" instead of classes. You may still see old code using JS and class components.
 
 It is recommended you also checkout [Project Organization](https://github.com/DangItJason/TutorBase/wiki/Project-Organization-Introduction) to understand how this project is organized.<br/>
 
