@@ -1,2 +1,1 @@
-Below is documentation for all of TutorBase's API endpoints for internal use, from `master`.
-The repository contains an api_operations.json. This is an [Insomnia Rest](https://insomnia.rest/) config file. Please download insomnia and import this file. Then you will have all the API calls setup for your use!
+All of our API documentation is stored in a file called Insomnia_tutorbase.json. This is an [Insomnia Rest](https://insomnia.rest/) config file. Please download insomnia and import this file. Then you will have all the API calls setup for your use! Insomnia is similar to the PostMan program.
